@@ -24,11 +24,11 @@ classifiers = [
 ]
 
 dependencies = [
-    "fonttools[woff]>=4.68.0",
-    "bdffont>=0.0.42",
-    "pcffont>=0.0.35",
-    "dfont>=0.0.3",
-    "png>=0.0.3",
+    "fonttools[woff]>=4.69.1",
+    "bdffont>=0.0.43",
+    "pcffont>=0.0.36",
+    "dfont>=0.0.4",
+    "png>=0.0.4",
 ]
 
 [dependency-groups]
