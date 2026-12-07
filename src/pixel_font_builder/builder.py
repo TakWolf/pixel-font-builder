@@ -285,7 +285,7 @@ class FontCollectionBuilder(UserList[FontBuilder]):
         return FontCollectionBuilder(self)
 
     def __deepcopy__(self, memo: dict[int, Any]) -> FontCollectionBuilder:
-        return FontCollectionBuilder((builder.deepcopy() for builder in self))
+        return FontCollectionBuilder(builder.deepcopy() for builder in self)
 
     def __eq__(self, other: object) -> bool:
         if not isinstance(other, FontCollectionBuilder):
