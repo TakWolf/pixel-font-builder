@@ -1,9 +1,10 @@
 from __future__ import annotations
 
 from collections import UserList
+from collections.abc import Mapping
 from copy import copy, deepcopy
 from os import PathLike
-from typing import Any, Mapping
+from typing import Any
 
 import fontTools.fontBuilder
 import fontTools.ttLib
