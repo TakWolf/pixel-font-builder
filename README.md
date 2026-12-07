@@ -162,7 +162,7 @@ def main() -> None:
     builder.save_ttf(outputs_dir.joinpath('my-font.ttf'))
     builder.save_ttf_woff(outputs_dir.joinpath('my-font.ttf.woff'))
     builder.save_ttf_woff2(outputs_dir.joinpath('my-font.ttf.woff2'))
-    builder.save_ms_bitmap_ttf(outputs_dir.joinpath('my-font.ms-bitmap.ttf'))
+    builder.save_ms_bitmap_ttf(outputs_dir.joinpath('my-font.ms.bitmap.ttf'))
     builder.save_otb(outputs_dir.joinpath('my-font.otb'))
     builder.save_dfont(outputs_dir.joinpath('my-font.dfont'))
     builder.save_bdf(outputs_dir.joinpath('my-font.bdf'))
@@ -195,36 +195,36 @@ def main() -> None:
         opentype.ColorTableFormat.COLR,
     }
 
-    builder.save_otf(outputs_dir.joinpath('my-font.colr.otf'))
-    builder.save_otf_woff(outputs_dir.joinpath('my-font.colr.otf.woff'))
-    builder.save_otf_woff2(outputs_dir.joinpath('my-font.colr.otf.woff2'))
-    builder.save_ttf(outputs_dir.joinpath('my-font.colr.ttf'))
-    builder.save_ttf_woff(outputs_dir.joinpath('my-font.colr.ttf.woff'))
-    builder.save_ttf_woff2(outputs_dir.joinpath('my-font.colr.ttf.woff2'))
+    builder.save_otf(outputs_dir.joinpath('my-font-color-colr.otf'))
+    builder.save_otf_woff(outputs_dir.joinpath('my-font-color-colr.otf.woff'))
+    builder.save_otf_woff2(outputs_dir.joinpath('my-font-color-colr.otf.woff2'))
+    builder.save_ttf(outputs_dir.joinpath('my-font-color-colr.ttf'))
+    builder.save_ttf_woff(outputs_dir.joinpath('my-font-color-colr.ttf.woff'))
+    builder.save_ttf_woff2(outputs_dir.joinpath('my-font-color-colr.ttf.woff2'))
 
     builder.meta_info.family_name = 'My Font Color CBDT'
     builder.opentype_config.color_table_formats = {
         opentype.ColorTableFormat.CBDT,
     }
 
-    builder.save_otf(outputs_dir.joinpath('my-font.cbdt.otf'))
-    builder.save_otf_woff(outputs_dir.joinpath('my-font.cbdt.otf.woff'))
-    builder.save_otf_woff2(outputs_dir.joinpath('my-font.cbdt.otf.woff2'))
-    builder.save_ttf(outputs_dir.joinpath('my-font.cbdt.ttf'))
-    builder.save_ttf_woff(outputs_dir.joinpath('my-font.cbdt.ttf.woff'))
-    builder.save_ttf_woff2(outputs_dir.joinpath('my-font.cbdt.ttf.woff2'))
+    builder.save_otf(outputs_dir.joinpath('my-font-color-cbdt.otf'))
+    builder.save_otf_woff(outputs_dir.joinpath('my-font-color-cbdt.otf.woff'))
+    builder.save_otf_woff2(outputs_dir.joinpath('my-font-color-cbdt.otf.woff2'))
+    builder.save_ttf(outputs_dir.joinpath('my-font-color-cbdt.ttf'))
+    builder.save_ttf_woff(outputs_dir.joinpath('my-font-color-cbdt.ttf.woff'))
+    builder.save_ttf_woff2(outputs_dir.joinpath('my-font-color-cbdt.ttf.woff2'))
 
     builder.meta_info.family_name = 'My Font Color SBIX'
     builder.opentype_config.color_table_formats = {
         opentype.ColorTableFormat.SBIX,
     }
 
-    builder.save_otf(outputs_dir.joinpath('my-font.sbix.otf'))
-    builder.save_otf_woff(outputs_dir.joinpath('my-font.sbix.otf.woff'))
-    builder.save_otf_woff2(outputs_dir.joinpath('my-font.sbix.otf.woff2'))
-    builder.save_ttf(outputs_dir.joinpath('my-font.sbix.ttf'))
-    builder.save_ttf_woff(outputs_dir.joinpath('my-font.sbix.ttf.woff'))
-    builder.save_ttf_woff2(outputs_dir.joinpath('my-font.sbix.ttf.woff2'))
+    builder.save_otf(outputs_dir.joinpath('my-font-color-sbix.otf'))
+    builder.save_otf_woff(outputs_dir.joinpath('my-font-color-sbix.otf.woff'))
+    builder.save_otf_woff2(outputs_dir.joinpath('my-font-color-sbix.otf.woff2'))
+    builder.save_ttf(outputs_dir.joinpath('my-font-color-sbix.ttf'))
+    builder.save_ttf_woff(outputs_dir.joinpath('my-font-color-sbix.ttf.woff'))
+    builder.save_ttf_woff2(outputs_dir.joinpath('my-font-color-sbix.ttf.woff2'))
 
     builder.meta_info.family_name = 'My Font Color All'
     builder.opentype_config.color_table_formats = {
@@ -233,12 +233,12 @@ def main() -> None:
         opentype.ColorTableFormat.SBIX,
     }
 
-    builder.save_otf(outputs_dir.joinpath('my-font.color-all.otf'))
-    builder.save_otf_woff(outputs_dir.joinpath('my-font.color-all.otf.woff'))
-    builder.save_otf_woff2(outputs_dir.joinpath('my-font.color-all.otf.woff2'))
-    builder.save_ttf(outputs_dir.joinpath('my-font.color-all.ttf'))
-    builder.save_ttf_woff(outputs_dir.joinpath('my-font.color-all.ttf.woff'))
-    builder.save_ttf_woff2(outputs_dir.joinpath('my-font.color-all.ttf.woff2'))
+    builder.save_otf(outputs_dir.joinpath('my-font-color-all.otf'))
+    builder.save_otf_woff(outputs_dir.joinpath('my-font-color-all.otf.woff'))
+    builder.save_otf_woff2(outputs_dir.joinpath('my-font-color-all.otf.woff2'))
+    builder.save_ttf(outputs_dir.joinpath('my-font-color-all.ttf'))
+    builder.save_ttf_woff(outputs_dir.joinpath('my-font-color-all.ttf.woff'))
+    builder.save_ttf_woff2(outputs_dir.joinpath('my-font-color-all.ttf.woff2'))
 
 
 if __name__ == '__main__':
@@ -265,7 +265,7 @@ Use the same coordinate systems as OpenType.
 | [TrueType](https://learn.microsoft.com/en-us/typography/truetype/) | `.ttf`, `.ttc` |
 | [WOFF File Format 1.0](https://www.w3.org/TR/WOFF/) | `.otf.woff`, `.ttf.woff` |
 | [WOFF File Format 2.0](https://www.w3.org/TR/WOFF2/) | `.otf.woff2`, `.ttf.woff2` |
-| [Microsoft Bitmap Only SFNT](https://fontforge.org/docs/techref/bitmaponlysfnt.html#ms) | `.ms-bitmap.ttf` |
+| [Microsoft Bitmap Only SFNT](https://fontforge.org/docs/techref/bitmaponlysfnt.html#ms) | `.ms.bitmap.ttf` |
 | [X11 OpenType Bitmap](https://fontforge.org/docs/techref/bitmaponlysfnt.html#x11-unix-linux) | `.otb` |
 | [Macintosh Datafork TrueType](https://fontforge.org/docs/techref/macformats.html) | `.dfont` |
 | [Glyph Bitmap Distribution Format](https://en.wikipedia.org/wiki/Glyph_Bitmap_Distribution_Format) | `.bdf` |
