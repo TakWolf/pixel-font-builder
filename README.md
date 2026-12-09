@@ -170,7 +170,7 @@ def main() -> None:
 
     builder.meta_info.family_name = 'My Font SquareDot'
     builder.opentype_config.outline_painter = opentype.SquareDotOutlinePainter()
-    
+
     builder.save_otf(outputs_dir.joinpath('my-font-square-dot.otf'))
     builder.save_otf_woff(outputs_dir.joinpath('my-font-square-dot.otf.woff'))
     builder.save_otf_woff2(outputs_dir.joinpath('my-font-square-dot.otf.woff2'))
@@ -180,7 +180,7 @@ def main() -> None:
 
     builder.meta_info.family_name = 'My Font CircleDot'
     builder.opentype_config.outline_painter = opentype.CircleDotOutlinePainter()
-    
+
     builder.save_otf(outputs_dir.joinpath('my-font-circle-dot.otf'))
     builder.save_otf_woff(outputs_dir.joinpath('my-font-circle-dot.otf.woff'))
     builder.save_otf_woff2(outputs_dir.joinpath('my-font-circle-dot.otf.woff2'))
