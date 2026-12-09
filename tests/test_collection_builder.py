@@ -13,7 +13,7 @@ def test_copy() -> None:
     assert collection_builder_1 == collection_builder_2
     assert collection_builder_1 is not collection_builder_2
 
-    for builder_1, builder_2 in zip(collection_builder_1, collection_builder_2):
+    for builder_1, builder_2 in zip(collection_builder_1, collection_builder_2, strict=True):
         assert builder_1 is builder_2
 
 
@@ -27,7 +27,7 @@ def test_deepcopy() -> None:
     assert collection_builder_1 == collection_builder_2
     assert collection_builder_1 is not collection_builder_2
 
-    for builder_1, builder_2 in zip(collection_builder_1, collection_builder_2):
+    for builder_1, builder_2 in zip(collection_builder_1, collection_builder_2, strict=True):
         assert builder_1 is not builder_2
 
 

@@ -186,7 +186,7 @@ def test_coexist_preserves_both_kerning_lookups(builder: FontBuilder, user_pair:
     pair_values = []
     for lookup in tb_gpos.LookupList.Lookup:
         for subtable in lookup.SubTable:
-            for left, pair_set in zip(subtable.Coverage.glyphs, subtable.PairSet):
+            for left, pair_set in zip(subtable.Coverage.glyphs, subtable.PairSet, strict=True):
                 for pair in pair_set.PairValueRecord:
                     pair_values.append((left, pair.SecondGlyph, pair.Value1.XAdvance))
     assert pair_values == [('a', 'b', -100), (*user_pair, -300)]

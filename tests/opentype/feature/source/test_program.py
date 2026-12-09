@@ -147,7 +147,7 @@ def test_deepcopy() -> None:
     assert feature_program_1 is not feature_program_2
     assert feature_program_1.sources is not feature_program_2.sources
 
-    for source_1, source_2 in zip(feature_program_1.sources, feature_program_2.sources):
+    for source_1, source_2 in zip(feature_program_1.sources, feature_program_2.sources, strict=True):
         assert source_1 is not source_2
 
 

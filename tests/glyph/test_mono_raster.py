@@ -28,7 +28,7 @@ def test_deepcopy() -> None:
     assert raster_1 is not raster_2
     assert raster_1.bitmap is not raster_2.bitmap
 
-    for bitmap_row_1, bitmap_row_2 in zip(raster_1.bitmap, raster_2.bitmap):
+    for bitmap_row_1, bitmap_row_2 in zip(raster_1.bitmap, raster_2.bitmap, strict=True):
         assert bitmap_row_1 is not bitmap_row_2
 
 
