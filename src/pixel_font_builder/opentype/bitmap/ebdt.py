@@ -1,4 +1,5 @@
 from collections.abc import Mapping, Sequence
+from itertools import pairwise
 
 from fontTools.ttLib.tables.E_B_D_T_ import ebdt_bitmap_format_1, ebdt_bitmap_format_2, ebdt_bitmap_format_5, ebdt_bitmap_format_6, ebdt_bitmap_format_7
 from fontTools.ttLib.tables.E_B_L_C_ import Strike, eblc_index_sub_table_1, eblc_index_sub_table_2, eblc_index_sub_table_5
@@ -46,7 +47,7 @@ def _big_metrics_signature(glyph: RasterGlyph[MonoRaster]) -> BigMetricsSignatur
 
 def _uses_consecutive_glyph_ids(glyph_names: Sequence[str], name_to_glyph_id: Mapping[str, int]) -> bool:
     glyph_ids = [name_to_glyph_id[glyph_name] for glyph_name in glyph_names]
-    return glyph_ids == list(range(glyph_ids[0], glyph_ids[-1] + 1))
+    return all(current == previous + 1 for previous, current in pairwise(glyph_ids))
 
 
 def _append_index_sub_table(
