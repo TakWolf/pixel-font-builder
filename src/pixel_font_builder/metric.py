@@ -19,9 +19,9 @@ class LineMetric:
         self.descent = descent
         self.line_gap = line_gap
 
-    def __mul__(self, other: Any) -> LineMetric:
+    def __mul__(self, other: object) -> LineMetric:
         if not isinstance(other, int):
-            raise TypeError(f'multiplier must be an integer, got {other!r}')
+            return NotImplemented
         return LineMetric(
             self.ascent * other,
             self.descent * other,
@@ -89,9 +89,9 @@ class FontMetric:
         self.strikeout_position = strikeout_position
         self.strikeout_thickness = strikeout_thickness
 
-    def __mul__(self, other: Any) -> FontMetric:
+    def __mul__(self, other: object) -> FontMetric:
         if not isinstance(other, int):
-            raise TypeError(f'multiplier must be an integer, got {other!r}')
+            return NotImplemented
         return FontMetric(
             self.font_size * other,
             self.horizontal_layout * other,
