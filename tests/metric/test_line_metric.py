@@ -3,7 +3,7 @@ from copy import copy, deepcopy
 from pixel_font_builder import LineMetric
 
 
-def test_line_metric_1() -> None:
+def test_line_metric_defaults() -> None:
     line_metric = LineMetric()
     assert line_metric.ascent == 0
     assert line_metric.descent == 0
@@ -11,7 +11,7 @@ def test_line_metric_1() -> None:
     assert line_metric.line_gap == 0
 
 
-def test_line_metric_2() -> None:
+def test_line_metric_scaling() -> None:
     line_metric = LineMetric(
         ascent=8,
         descent=-2,

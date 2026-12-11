@@ -1,7 +1,7 @@
 from pixel_font_builder import Raster
 
 
-def test_raster_1() -> None:
+def test_raster_offsets_and_dimensions() -> None:
     raster = Raster(
         horizontal_offset=(1, 2),
         vertical_offset=(3, 4),
@@ -30,7 +30,7 @@ def test_raster_1() -> None:
     assert raster.vertical_offset_y == 8
 
 
-def test_raster_2() -> None:
+def test_raster_defaults() -> None:
     raster = Raster()
     assert raster.horizontal_offset == (0, 0)
     assert raster.vertical_offset == (0, 0)
